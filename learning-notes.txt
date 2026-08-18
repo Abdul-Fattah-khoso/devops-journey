@@ -1,1 +1,2 @@
 Devops step 1: I mastered the linux command line!
+DevOps Step 2: I successfully pushed code to the cloud on GitHub!
